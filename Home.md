@@ -1,7 +1,7 @@
 "<!DOCTYPE html>
 <html>
 <body>
-<a href='blink://my_host'>
+<a href='http://my_host'>
     Go to Mail!
 </a></body>
 </html>
